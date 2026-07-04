@@ -1,6 +1,6 @@
-# Hi 👋, I'm Korone
+# Hi 👋, I'm KoroneDev09
 
-### A indie developer
+### A passionate developer from around the world
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=NerdKorone&label=Profile views&color=0e75b6&style=flat" alt="NerdKorone" /> </p>
 
