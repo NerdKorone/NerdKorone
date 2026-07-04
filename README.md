@@ -6,7 +6,7 @@
 
 - 🔭 I'm currently working on **some small project**
 
-- 🌱 I'm currently learning **Python and Game Dev**
+- 🌱 I'm currently learning **Python,C++ and Lua**
 
 - 👯 I'm looking to collaborate on **open source & game project**
 
